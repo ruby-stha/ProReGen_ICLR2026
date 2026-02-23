@@ -28,7 +28,6 @@ conda activate <env>
 1. Colored-MNIST
 2. MNIST-Correlation
 3. Corrupted-CIFAR10
-4. CelebA
 
 Datasets can be downloaded from the link [here](https://drive.google.com/drive/folders/1AYOXCVsZHBOmZNHVgaYBtmaGdh0UoU_0?usp=sharing).
 
