@@ -1,0 +1,11 @@
+torch>=2.1,<2.2
+torchvision>=0.16,<0.17
+lightning-fabric>=2.2,<2.3
+numpy>=1.21,<1.26
+pandas>=1.3,<2.0
+matplotlib>=3.4,<3.9
+PyYAML>=5.4,<6.1
+tqdm>=4.62,<5.0
+Pillow>=8.3,<10.0
+blobfile
+imageio

@@ -1,0 +1,45 @@
+data_params:
+  dataset_name: mnist_zigzag
+  train_data_path: "/zigzag/partitions_v2/0.995"
+  test_data_path: "/zigzag/partitions_v2/test"
+  val_data_path: "/zigzag/partitions_v2/val"
+  train_batch_size:  64
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 1
+  retrieval_category: generic
+  no_pad: False
+  return_extra_tres: True
+  send_normalized_info: True
+  reweight: False
+
+vae_cls_params:
+  data_channels: 1
+  latent_dim:  32
+  final_encoder_size: 1
+  use_labels: True
+  kernel_size: 7
+  n_channels: [32, 64, 128, 256, 512]
+  naive_training: True
+  img_HW: 32
+  run_for: naive
+  addn_enc_dims: 4
+  addn_dec_dims: 8
+
+trainer_params:
+  run_on_gpu: True
+  max_epochs: 300
+
+experiment_params:
+  LR: 0.0001
+  WD: 0.01
+  beta_val: 0.1
+  perc_loss_wt: 0
+  data_specific_lbl_map: True
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  num_values_per_lbl: 2
+
+log_params:
+  dir: #location to save training outputs and logs
+  name: "VAE"

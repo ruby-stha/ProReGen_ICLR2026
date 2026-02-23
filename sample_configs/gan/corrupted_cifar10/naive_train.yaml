@@ -1,0 +1,25 @@
+data_params:
+  dataset_name: corrupted_cifar10
+  train_data_path: "/cifar_corrupted/all_images/train/0.70"
+  test_data_path: "/cifar_corrupted/all_images/test"
+  val_data_path: "/cifar_corrupted/all_images/valid"
+  train_batch_size:  64
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 3
+  retrieval_category: generic
+  oracle_training: False
+  reweight: False
+
+exp_params:
+  n_epochs: 200
+  lr_gen_model: 0.0002
+  latent_dim: 100
+  n_condition_lbls: 2
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 5
+  count_treatment: 5
+  img_dim: 32
+
+output_dirs: #location to save training outputs and logs

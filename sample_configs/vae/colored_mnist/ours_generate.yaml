@@ -1,0 +1,31 @@
+data_params:
+  dataset_name: cmnist
+  n_channels: 3
+
+vae_cls_params:
+  data_channels: 3
+  latent_dim:  32
+  final_encoder_size: 1
+  n_labels: 1 #for majority vae
+  use_labels: True #for majority vae
+  t_res_dim: 10 #for minority residual vae
+  minority_approach: additive_formulation #OPTIONS: {general_formulation_resnetstyle, additive_formulation}
+
+exp_params:
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 10
+  count_treatment: 10
+  op_HW: 28
+  img_size: 32
+  per_subgroup_count: 250
+  
+generate_for_model: VAE_decoder_expanded
+
+output_dirs:
+  generations: #location to save the image generations
+  log_dir: #location to save the generation logs
+
+ckpts:
+  majority_lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  minority_VAE: #location for minority/stage-II checkpoint

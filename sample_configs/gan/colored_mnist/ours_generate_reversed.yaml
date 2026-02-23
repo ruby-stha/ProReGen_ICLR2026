@@ -1,0 +1,25 @@
+data_params:
+  dataset_name: cmnist
+  n_channels: 3
+
+exp_params:
+  latent_dim: 100
+  covariate_lbl_index: 1
+  treatment_lbl_index: 0
+  count_covariate: 10
+  count_treatment: 10
+  minority_approach: additive_formulation
+  t_res_dim: 10
+  img_size: 32
+  op_HW: 28
+  per_subgroup_count: 250
+
+generate_for_model: GAN_generator_expanded
+
+output_dirs:
+  generations: #location to save the generated images
+  log_dir: #location to save the generation log
+
+ckpts:
+  majority_lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  modifier_network_generator:  #location for trained minority/stage-II checkpoint

@@ -1,0 +1,20 @@
+data_params:
+  dataset_name: cmnist
+  train_data_path: "/cmnist/0.5pct/train"
+  test_data_path: "/cmnist/test"
+  val_data_path: "/cmnist/0.5pct/valid"
+  train_batch_size:  128
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 3
+  retrieval_category: majority
+
+exp_params:
+  n_epochs: 50
+  lr_label_net: 0.001
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 10
+  count_treatment: 10
+
+output_dirs: #location to save training ckpt and logs

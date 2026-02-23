@@ -1,0 +1,38 @@
+data_params:
+  dataset_name: cmnist
+  train_data_path: "/cmnist/0.5pct/train"
+  test_data_path: "/cmnist/test"
+  val_data_path: "/cmnist/0.5pct/valid"
+  train_batch_size:  64
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 3
+  retrieval_category: majority
+
+vae_cls_params:
+  data_channels: 3
+  latent_dim:  32
+  final_encoder_size: 1
+  use_labels: True
+  n_labels: 1
+  n_values_per_lbl: 10
+  kernel_size: 7
+  run_for: majority
+  
+
+trainer_params:
+  run_on_gpu: True
+  max_epochs: 300
+
+
+experiment_params:
+  LR: 0.0001
+  WD: 0.001
+  beta_val: 0.1
+  perc_loss_wt: 0
+  covariate_lbl_index: 0
+  num_values_per_lbl: 10
+
+log_params:
+  dir: #location to save training outputs and logs
+  name: VAE

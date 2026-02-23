@@ -1,0 +1,13 @@
+data_params:
+  dataset_name: corrupted_cifar10
+  n_channels: 3
+  img_hw: 32
+
+exp_params:
+  n_classes: 5
+  model: resnet_18
+  latent_dim: 50
+
+test_checkpoints:
+  lbl0_cls: path to object oracle
+  lbl1_cls: path to corruption oracle

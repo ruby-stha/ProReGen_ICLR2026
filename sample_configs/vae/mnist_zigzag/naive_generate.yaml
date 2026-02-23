@@ -1,0 +1,29 @@
+data_params:
+  dataset_name: mnist_zigzag
+
+vae_cls_params:
+  data_channels: 1
+  latent_dim:  32
+  final_encoder_size: 1
+  use_labels: True
+  kernel_size: 7
+  n_channels: [32, 64, 128, 256, 512]
+  naive_training: True
+  img_HW: 32
+  addn_enc_dims: 4
+  addn_dec_dims: 8
+
+exp_params:
+  count_lbl0: 2
+  count_lbl1: 2
+  op_HW: 28
+  per_subgroup_count: 6250
+
+generate_for_model: VAE_naive
+
+output_dirs:
+  generations: #location to save the image generations
+  log_dir: #location to save the generation logs
+
+ckpts:
+  naive_VAE: #location for trained vae checkpoint

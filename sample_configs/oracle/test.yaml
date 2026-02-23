@@ -1,0 +1,23 @@
+data_params:
+  dataset_name: mnist_zigzag #OPTIONS: mnist_zigzag for MNIST-Correlation, cmnist for Colored-MNIST, corrupted_cifar10 for Corrupted-CIFAR10 
+  train_data_path: #path to training dataset
+  test_data_path: #path to test dataset
+  val_data_path: #path to validation dataset
+  train_batch_size:  64
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 3
+  retrieval_category: generic
+  img_hw: 28
+  no_pad: True
+  oracle_training: True
+
+exp_params:
+  n_epochs: 100
+  train_for_lbl_index: 0
+  n_classes: 2
+  model: mlp_simple #OPTIONS: 'mlp_simple' for Colored-MNIST/MNIST-Correlation, 'resnet_18' for Corrupted-CIFAR10
+  latent_dim: 50 #OPTIONS: 50 for Colored-MNIST/MNIST-Correlation, 512 for Corrupted-CIFAR10
+
+ckpts:
+  classifier: #Location to oracle ckpt

@@ -1,0 +1,43 @@
+data_params:
+  dataset_name: cmnist
+  train_data_path: "/cmnist/0.5pct/train"
+  test_data_path: "/cmnist/test"
+  val_data_path: "/cmnist/0.5pct/valid"
+  train_batch_size:  32
+  val_batch_size: 32
+  test_batch_size: 32
+  n_channels: 3
+  retrieval_category: minority
+
+vae_cls_params:
+  data_channels: 3
+  latent_dim:  32
+  final_encoder_size: 1
+  n_labels: 1 #for majority vae
+  n_values_per_lbl: 10
+  use_labels: True #for majority vae
+  t_res_dim: 10 #for minority vae
+  minority_approach: additive_formulation #OPTIONS: {general_formulation_resnetstyle, additive_formulation}
+  img_HW: 32
+
+
+trainer_params:
+  run_on_gpu: True
+  max_epochs: 100
+
+experiment_params:
+  LR: 0.0001
+  WD: 0.001
+  beta_val: 0.1
+  perc_loss_wt: 0
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 10
+  count_treatment: 10
+
+log_params:
+  dir: #location to save training outputs and logs
+
+majority_ckpts: #these are trained on majority data
+  lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  vae: #location for majority checkpoint

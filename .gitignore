@@ -1,0 +1,18 @@
+# Ignore compiled/cached files
+*.o
+*.class
+*.png
+*.pyc
+*.log
+*pycache*
+*.out
+
+# Ignore log, data, result directories/files
+/results/
+/run_logs/
+
+# Others
+todo.txt
+dont_push
+temp_configs
+scripts

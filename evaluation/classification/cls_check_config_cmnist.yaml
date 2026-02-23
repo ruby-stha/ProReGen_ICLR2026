@@ -1,0 +1,12 @@
+exp_params:
+  data_channels: 3
+  latent_dim: 50
+  n_classes: 10
+  model_type: mlp-simple
+  img_hw: 28
+
+test_checkpoints:
+  vae_from_main: path to digit feature extractor
+  main_cls: path to digit classifier
+  vae_from_spurious: path to color feature extractor
+  spurious_cls: path to color classifier

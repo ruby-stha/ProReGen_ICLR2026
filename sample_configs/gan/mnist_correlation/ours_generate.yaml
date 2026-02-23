@@ -1,0 +1,28 @@
+data_params:
+  dataset_name: mnist_zigzag
+  n_channels: 1
+
+exp_params:
+  latent_dim: 100
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 2
+  count_treatment: 2
+  minority_approach: additive_formulation
+  t_res_dim: 2
+  img_size: 32
+  op_HW: 28
+  per_subgroup_count: 6250
+  manipulate_residual_with_addn_info: True
+
+generate_for_model: GAN_generator_expanded
+
+output_dirs:
+  generations: #location to save the generated images
+  log_dir: #location to save the generation log
+
+ckpts:
+  majority_lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  modifier_network_generator: #location for trained minority/stage-II checkpoint
+
+

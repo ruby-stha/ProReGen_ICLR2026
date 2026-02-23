@@ -1,0 +1,28 @@
+data_params:
+  dataset_name: cmnist
+  train_data_path: "/cmnist/5pct/train"
+  test_data_path: "/cmnist/test"
+  val_data_path: "/cmnist/5pct/valid"
+  train_batch_size:  32
+  val_batch_size: 32
+  test_batch_size: 32
+  n_channels: 3
+  retrieval_category: generic
+  return_sample_weights: True
+
+exp_params:
+  n_epochs: 200
+  latent_dim: 100
+  lr_gen_model: 0.0002
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 10
+  count_treatment: 10
+  img_dim: 32
+  minority_approach: additive_formulation
+  t_res_dim: 10
+
+output_dirs: #location to save training outputs and logs
+
+majority_ckpts:
+  lbl_net: #location for label predictor checkpoint, x2=m(x1)

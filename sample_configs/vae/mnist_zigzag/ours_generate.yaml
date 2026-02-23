@@ -1,0 +1,37 @@
+data_params:
+  dataset_name: mnist_zigzag
+  n_channels': 1
+
+vae_cls_params:
+  data_channels: 1
+  latent_dim: 32
+  final_encoder_size: 1
+  use_labels: True
+  n_labels: 1
+  n_values_per_lbl: 2
+  kernel_size: 7
+  n_channels: [32, 64, 128, 256, 512]
+  img_HW: 32
+  t_res_dim: 2
+  minority_approach: additive_formulation #OPTIONS: {general_formulation_resnetstyle, additive_formulation}
+
+exp_params:
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 2
+  count_treatment: 2
+  op_HW: 28
+  img_size: 32
+  per_subgroup_count: 6250
+  manipulate_residual_with_addn_info: True
+  
+
+generate_for_model: VAE_decoder_expanded
+
+output_dirs:
+  generations: #location to save the image generations
+  log_dir: #location to save the generation logs
+
+ckpts:
+  majority_lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  minority_VAE: #location for minority/stage-II checkpoint

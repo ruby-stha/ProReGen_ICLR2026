@@ -1,0 +1,27 @@
+data_params:
+  dataset_name: cmnist
+
+vae_cls_params:
+  data_channels: 3
+  latent_dim:  32
+  final_encoder_size: 1
+  use_labels: True
+  n_labels: 2
+  n_values_per_lbl: 10
+  kernel_size: 7
+  naive_training: True
+
+exp_params:
+  count_lbl0: 10
+  count_lbl1: 10
+  op_HW: 28
+  per_subgroup_count: 250
+
+generate_for_model: VAE_naive
+
+output_dirs:
+  generations: #location to save the image generations
+  log_dir: #location to save the generation logs
+
+ckpts:
+  naive_VAE: #location for trained vae checkpoint

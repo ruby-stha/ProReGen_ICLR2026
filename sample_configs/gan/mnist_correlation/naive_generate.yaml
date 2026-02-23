@@ -1,0 +1,9 @@
+exp_params:
+  latent_dim: 100
+  count_covariate: 2
+  count_treatment: 2
+  img_dim: 32
+  img_channels: 1
+  addn_info_dims: 4
+  dataset_name: 'mnist_zigzag'
+  op_HW: 28

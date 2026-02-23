@@ -1,0 +1,13 @@
+data_params:
+  dataset_name: mnist_zigzag
+  n_channels: 1
+  img_hw: 28
+
+exp_params:
+  n_classes: 2
+  model: mlp-simple
+  latent_dim: 50
+
+test_checkpoints:
+  lbl0_cls: path to even odd oracle
+  lbl1_cls: path to absence/presence of zigzag oracle

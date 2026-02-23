@@ -1,0 +1,22 @@
+data_params:
+  dataset_name: mnist_zigzag
+  train_data_path: "/zigzag/partitions/0.995"
+  test_data_path: "/zigzag/partitions/test"
+  val_data_path: "/zigzag/partitions/val"
+  train_batch_size:  64
+  val_batch_size: 64
+  test_batch_size: 64
+  n_channels: 1
+  retrieval_category: majority
+  no_pad: False
+
+exp_params:
+  n_epochs: 200
+  lr_gen_model: 0.0002
+  latent_dim: 100
+  covariate_lbl_index: 0
+  count_covariate: 2
+  count_treatment: 2
+  img_dim: 32
+
+output_dirs: #location to save training outputs and logs

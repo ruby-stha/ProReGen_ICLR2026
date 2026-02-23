@@ -1,0 +1,29 @@
+data_params:
+  dataset_name: corrupted_cifar10
+  train_data_path: "/cifar_corrupted/all_images/train/0.70"
+  test_data_path: "/cifar_corrupted/all_images/test"
+  val_data_path: "/cifar_corrupted/all_images/valid"
+  train_batch_size:  32
+  val_batch_size: 32
+  test_batch_size: 32
+  n_channels: 3
+  retrieval_category: minority
+  oracle_training: False
+
+exp_params:
+  n_epochs: 200
+  latent_dim: 100
+  lr_gen_model: 0.0002
+  covariate_lbl_index: 0
+  treatment_lbl_index: 1
+  count_covariate: 5
+  count_treatment: 5
+  img_dim: 32
+  minority_approach: general_formulation_resnetstyle
+  t_res_dim: 5
+
+output_dirs: #location to save training outputs and logs
+
+majority_ckpts: #these are trained on majority data
+  lbl_net: #location for label predictor checkpoint, x2=m(x1)
+  GAN: #location for majority checkpoint
