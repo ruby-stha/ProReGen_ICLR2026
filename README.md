@@ -1,6 +1,6 @@
 # ProReGen_ICLR2026
 
-This repository provides the official PyTorch implementation of the paper <b>[ProReGen: Progressive Residual Generation under Attribute Correlations](https://openreview.net/pdf?id=2LzYaW032Q).</b>
+This repository provides the PyTorch implementation of the paper <b>[ProReGen: Progressive Residual Generation under Attribute Correlations](https://openreview.net/pdf?id=2LzYaW032Q).</b>
 
 ## Installation
 
